@@ -1,0 +1,12 @@
+<h1>See our top restaurants here!</h1>
+
+<div id="restaurants">
+  <% @restaurants.each do |restaurant| %>
+    <%= render restaurant %>
+    <p>
+      <%= link_to "Show this restaurant", restaurant %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "Back to all restaurants", restaurants_path %>
