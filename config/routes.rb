@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :restaurants
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
@@ -11,4 +12,26 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+
 end
+
+
+# resources :restaurants
+
+# # READ ALL
+# get 'restaurants', to: 'restaurants#index'
+
+# # READ ONE
+# get 'restaurants/:id', to: 'restaurants#show', as: :restaurant
+
+# # CREATE
+# get 'restaurants/new', to: 'restaurants#new'
+# post 'restaurants', to: 'restaurants#create'
+
+# # UPDATE
+# get 'restaurants/:id/edit', to: 'restaurants#edit'
+# patch 'restaurants/:id', to: 'restaurants#update'
+
+# # DELETE
+# delete 'restaurants/:id', to: 'restaurants#destroy'
